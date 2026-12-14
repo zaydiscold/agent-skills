@@ -8,6 +8,7 @@ Every skill lives in [`skills/`](./skills) as a self-contained folder with its o
 
 | Skill | What it does | Upstream |
 |-------|--------------|----------|
+| [`arxiv-dive`](./skills/arxiv-dive) | Dig through arXiv across distant fields and bring back ideas to try, with paper links and a small experiment for each. | _original_ |
 | [`bird`](./skills/bird) | Read, search, and browse Twitter/X from any agent via the `bird` CLI — paste an x.com link and it reads it directly. | [bird-skill](https://github.com/zaydiscold/bird-skill) |
 | [`chembl-bioactivity-audit`](./skills/chembl-bioactivity-audit) | Query ChEMBL for measured bioactivity on a drug-design target — clinical-stage hits, Kd/Ki benchmarks, phospholipidosis flags, and alternative chemotypes with real binding data. | _original_ |
 | [`codex-orchestrator-antigravity`](./skills/codex-orchestrator-antigravity) | Orchestrate parallel OpenAI Codex CLI agents over tmux for multi-step coding pipelines and agent-swarm execution. | [codex-orchestrator-antigravity-skill](https://github.com/zaydiscold/codex-orchestrator-antigravity-skill) |

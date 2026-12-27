@@ -21,6 +21,7 @@ Every skill lives in [`skills/`](./skills) as a self-contained folder with its o
 | [`nasa-coding-standards`](./skills/nasa-coding-standards) | Audit and auto-refactor code against NASA JPL's "Power of 10" safety-critical rules (C/C++, Python, JS, TS, Go). | [nasa-coding-standards-skill](https://github.com/zaydiscold/nasa-coding-standards-skill) |
 | [`screenie`](./skills/screenie) | View the most recent macOS screenshot without a path — say "screenie" / "sc" and the agent finds the newest grab in `~/Pictures/Screenshots` (HEIC→PNG) and looks at it. | _original_ |
 | [`skillception`](./skills/skillception) | The meta-skill — author, refactor, and audit agent skills (Claude Code, Agent SDK, Codex, Cursor, Antigravity, Hermes) the right way. | _original_ |
+| [`tool-call-wins`](./skills/tool-call-wins) | Measure T3 tool time and reduce fixed waits, shell startup, repeat test launches and literal lookup costs. | _original_ |
 
 ## Install
 
